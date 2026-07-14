@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Details Form</title>
+
+    <style>
+        body{
+            background-color:#87CEEB;   /* Sky Blue */
+            font-family:Arial, sans-serif;
+        }
+
+        h1{
+            color:#003366;
+        }
+
+        fieldset{
+            background-color:white;
+            border:2px solid #003366;
+            border-radius:8px;
+        }
+
+        input[type="submit"]{
+            background-color:#007BFF;
+            color:white;
+            border:none;
+            padding:8px 20px;
+            border-radius:5px;
+            cursor:pointer;
+            font-size:16px;
+        }
+
+        input[type="submit"]:hover{
+            background-color:#0056b3;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<center>
+    <h1>Contact Details</h1>
+</center>
+
+<form>
+    <fieldset style="width:700px; margin:auto; padding:20px;">
+        <p>Please enter your personal details:</p>
+
+        <table cellpadding="10">
+            <tr>
+                <td><b>First name:*</b></td>
+                <td><input type="text" required></td>
+            </tr>
+
+            <tr>
+                <td><b>Last name:*</b></td>
+                <td><input type="text" required></td>
+            </tr>
+
+            <tr>
+                <td>Street address:</td>
+                <td><input type="text" size="50"></td>
+            </tr>
+
+            <tr>
+                <td>Town/City:</td>
+                <td><input type="text"></td>
+            </tr>
+
+            <tr>
+                <td>Postcode/Zip:</td>
+                <td><input type="text"></td>
+            </tr>
+
+            <tr>
+                <td>Telephone:</td>
+                <td><input type="tel"></td>
+            </tr>
+
+            <tr>
+                <td>Mobile:</td>
+                <td><input type="tel"></td>
+            </tr>
+
+            <tr>
+                <td><b>Email address:*</b></td>
+                <td><input type="email" size="50" required></td>
+            </tr>
+        </table>
+
+        <center>
+            <p><b>Fields marked * are required.</b></p>
+            <input type="submit" value="Submit">
+        </center>
+    </fieldset>
+</form>
+
+</body>
+</html>
